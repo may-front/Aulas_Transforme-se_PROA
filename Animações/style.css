@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.item {
+  width: 200px;
+  height: 200px;
+  background-color: red;
+  margin: 2% auto;
+
+  animation-name: transformar;
+  animation-duration: 4s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  /* quantidade ou valor infinite */
+  animation-fill-mode: forwards; /*ou backwards*/
+  animation-direction: alternate;
+}
+
+.item:hover {
+  animation-play-state: paused;
+}
+@keyframes transformar {
+  from {
+  }
+
+  25% {
+    transform: translateX(100px);
+  }
+  50% {
+    transform: scale(1.5) rotate(0);
+  }
+
+  75% {
+    transform: scale(1.2) rotate(360deg);
+  }
+  to {
+    background-color: green;
+    border-radius: 50%;
+  }
+}
+
+@keyframes amm {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    width: 100%.;
+  }
+}

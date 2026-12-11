@@ -1,0 +1,24 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.cep {
+  width: 30%;
+  height: 200px;
+  margin: 5% auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(14, 0, 75);
+  color: #fff;
+  border-radius: 10px;
+  gap: 10px;
+}
+
+#btnEnviar {
+  width: 80px;
+  height: 20px;
+}
